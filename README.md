@@ -4,5 +4,4 @@
 
 <h1 align="center">Manga reader</h1>
 
-
-a local Manga reader
+<h1 align="center">Manga reader</h1>
